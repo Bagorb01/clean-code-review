@@ -1,0 +1,9 @@
+POST http://localhost:5055/auth/register
+Content-Type: application/json
+
+{
+    "firstName": "Brooke",
+    "lastName": "Gorb",
+    "email": "bgorb@gmail.com",
+    "password": "password123"
+}
